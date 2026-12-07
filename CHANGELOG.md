@@ -1,5 +1,10 @@
 <!-- markdownlint-disable -->
 
+# v1.11.0 / 2026-12-07
+
+* Build with golang 1.27.4
+* Dependencies update
+
 # v1.10.0 / 2026-10-22
 
 * Build with golang 1.27.3
